@@ -1,6 +1,6 @@
 # Table of Contents
 
-Language: **English** | [Francais](i18n/fr/TOC.md)
+Language: **English** | [Français](i18n/fr/TOC.md)
 
 This document provides an overview of all documentation files in this directory.
 

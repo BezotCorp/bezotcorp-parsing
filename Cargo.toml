@@ -1,8 +1,12 @@
 [package]
-name = "common_parsing"
+name = "bezotcorp-parsing"
 version = "0.1.0"
 edition = "2024"
-description = "A library for common parsing utilities."
+description = "Cursor-based text parsing, unified diff path extraction, and lightweight date validation."
 license = "Apache-2.0"
+repository = "https://github.com/BezotCorp/bezotcorp-parsing"
+readme = "README.md"
+keywords = ["parsing", "cursor", "diff", "text"]
+categories = ["parsing", "text-processing"]
 
 [dependencies]

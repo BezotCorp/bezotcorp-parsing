@@ -1,4 +1,3 @@
-// projects/libraries/common_parsing/src/cursor.rs
 use crate::cursor_position::CursorPosition;
 
 pub struct Cursor<'a> {

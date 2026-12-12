@@ -1,4 +1,3 @@
-// projects/libraries/common_parsing/src/diff_parser.rs
 use std::collections::HashSet;
 use std::path::PathBuf;
 
