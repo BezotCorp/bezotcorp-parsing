@@ -1,4 +1,3 @@
-// projects/libraries/common_parsing/src/date_parser.rs
 /// Parses a date string in the format `YYYY-MM-DD`. Returns the input if valid.
 /// (Lightweight validation; does not validate month/day combinations like Feb 30.)
 pub fn parse_date(date_str: &str) -> Option<String> {
